@@ -1,0 +1,49 @@
+name: Test Scryfall Land Import
+
+on:
+  workflow_dispatch:
+    inputs:
+      dataset:
+        description: 'Bulk dataset (start with default_cards)'
+        required: true
+        type: choice
+        options:
+          - default_cards
+          - all_cards
+        default: default_cards
+
+permissions:
+  contents: read
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run importer tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Import land data
+        run: python import_scryfall.py --bulk-type '${{ inputs.dataset }}' --output data
+
+      - name: Display size summary
+        run: |
+          ls -lh data
+          python -m json.tool data/manifest.json
+
+      - name: Upload validation report
+        uses: actions/upload-artifact@v4
+        with:
+          name: land-import-report-${{ inputs.dataset }}
+          path: data/manifest.json
+          retention-days: 7
+          if-no-files-found: error
