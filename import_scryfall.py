@@ -100,8 +100,11 @@ def build(source, output, bulk_type='all_cards', source_meta=None):
     stats = defaultdict(int)
     for card in records(source):
         stats['scanned'] += 1
-        if not is_land(card) or not card.get('id'):
-            continue
+       if card.get('lang') != 'en':
+    continue
+           
+       if not is_land(card) or not card.get('id'):
+    continue
         stats['land_printing_records'] += 1
         ids = identities(card)
         for identity in ids:
