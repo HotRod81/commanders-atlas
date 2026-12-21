@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       dataset:
-        description: 'Bulk dataset (use default_cards for English printings)'
+        description: 'Bulk dataset (default_cards recommended for English-only)'
         required: true
         type: choice
         options:
@@ -29,7 +29,7 @@ jobs:
           python-version: '3.11'
 
       - name: Check Python syntax
-        run: python -m compileall -q import_scryfall.py match_land_cycles.py classify_lands.py tests
+        run: python -m compileall -q import_scryfall.py match_land_cycles.py classify_lands.py detect_new_cycles.py tests
 
       - name: Run automated tests
         run: python -m unittest discover -s tests -v
@@ -62,22 +62,31 @@ jobs:
             --output data/lands.classified.json \
             --report data/land_classification_report.json
 
-      - name: Display summaries
+      - name: Detect potential new cycles
+        run: |
+          python detect_new_cycles.py \
+            --lands data/lands.classified.json \
+            --printings data/printings.json \
+            --baseline cycle_detection_baseline.json \
+            --output-baseline data/cycle_detection_baseline.next.json \
+            --report data/new_cycle_candidates.json
+
+      - name: Show summaries
         run: |
           python -c "import json; print('Import:', json.load(open('data/manifest.json'))['counts'])"
-          python -c "import json; print('Matching:', json.load(open('data/land_cycle_match_report.json'))['summary'])"
           python -c "import json; print('Classification:', json.load(open('data/land_classification_report.json'))['counts'])"
+          python -c "import json; r=json.load(open('data/new_cycle_candidates.json')); print('Detection:', {'mode':r['mode'], 'new_land_count':r['new_land_count'], 'candidate_groups':len(r['candidates'])})"
 
-      - name: Upload reports and classified data
+      - name: Upload reports and next baseline
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: atlas-stage-a-${{ inputs.dataset }}
+          name: atlas-stage-b-${{ inputs.dataset }}
           path: |
             data/manifest.json
             data/land_cycle_match_report.json
-            data/land_cycles.matched.json
             data/land_classification_report.json
-            data/lands.classified.json
+            data/new_cycle_candidates.json
+            data/cycle_detection_baseline.next.json
           retention-days: 7
           if-no-files-found: warn
