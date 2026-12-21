@@ -19,7 +19,6 @@ jobs:
   import:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -29,21 +28,45 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Run importer tests
+      - name: Check Python syntax
+        run: python -m compileall -q import_scryfall.py match_land_cycles.py tests
+
+      - name: Run importer and matcher tests
         run: python -m unittest discover -s tests -v
 
-      - name: Import land data
+      - name: Import English land data
         run: python import_scryfall.py --bulk-type '${{ inputs.dataset }}' --output data
 
-      - name: Display size summary
+      - name: Match cycle members to Oracle IDs
+        shell: bash
         run: |
-          ls -lh data
-          python -m json.tool data/manifest.json
+          set +e
+          python match_land_cycles.py \
+            --registry land_cycles.json \
+            --lands data/lands.json \
+            --output data/land_cycles.matched.json \
+            --report data/land_cycle_match_report.json
+          status=$?
+          set -e
+          if [ "$status" -eq 2 ]; then
+            echo '::warning::Some matches need review. Check the matching report.'
+          elif [ "$status" -ne 0 ]; then
+            exit "$status"
+          fi
 
-      - name: Upload validation report
+      - name: Show report summaries
+        run: |
+          python -m json.tool data/manifest.json
+          python -c "import json; print(json.dumps(json.load(open('data/land_cycle_match_report.json'))['summary'], indent=2))"
+
+      - name: Upload reports and matched registry
+        if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: land-import-report-${{ inputs.dataset }}
-          path: data/manifest.json
+          name: atlas-land-import-and-matches-${{ inputs.dataset }}
+          path: |
+            data/manifest.json
+            data/land_cycle_match_report.json
+            data/land_cycles.matched.json
           retention-days: 7
-          if-no-files-found: error
+          if-no-files-found: warn
