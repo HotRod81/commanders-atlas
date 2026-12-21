@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       dataset:
-        description: 'Bulk dataset (start with default_cards)'
+        description: 'Bulk dataset (use default_cards for English printings)'
         required: true
         type: choice
         options:
@@ -29,9 +29,9 @@ jobs:
           python-version: '3.11'
 
       - name: Check Python syntax
-        run: python -m compileall -q import_scryfall.py match_land_cycles.py tests
+        run: python -m compileall -q import_scryfall.py match_land_cycles.py classify_lands.py tests
 
-      - name: Run importer and matcher tests
+      - name: Run automated tests
         run: python -m unittest discover -s tests -v
 
       - name: Import English land data
@@ -49,24 +49,35 @@ jobs:
           status=$?
           set -e
           if [ "$status" -eq 2 ]; then
-            echo '::warning::Some matches need review. Check the matching report.'
+            echo '::warning::Some Oracle ID matches require review.'
           elif [ "$status" -ne 0 ]; then
             exit "$status"
           fi
 
-      - name: Show report summaries
+      - name: Classify lands using approved cycles
         run: |
-          python -m json.tool data/manifest.json
-          python -c "import json; print(json.dumps(json.load(open('data/land_cycle_match_report.json'))['summary'], indent=2))"
+          python classify_lands.py \
+            --lands data/lands.json \
+            --registry land_cycles.json \
+            --output data/lands.classified.json \
+            --report data/land_classification_report.json
 
-      - name: Upload reports and matched registry
+      - name: Display summaries
+        run: |
+          python -c "import json; print('Import:', json.load(open('data/manifest.json'))['counts'])"
+          python -c "import json; print('Matching:', json.load(open('data/land_cycle_match_report.json'))['summary'])"
+          python -c "import json; print('Classification:', json.load(open('data/land_classification_report.json'))['counts'])"
+
+      - name: Upload reports and classified data
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: atlas-land-import-and-matches-${{ inputs.dataset }}
+          name: atlas-stage-a-${{ inputs.dataset }}
           path: |
             data/manifest.json
             data/land_cycle_match_report.json
             data/land_cycles.matched.json
+            data/land_classification_report.json
+            data/lands.classified.json
           retention-days: 7
           if-no-files-found: warn
