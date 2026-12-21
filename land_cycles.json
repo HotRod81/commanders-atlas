@@ -2,6 +2,1641 @@
   "schema_version": "1.0.0",
   "language": "en",
   "updated_at": null,
-  "cycles": [],
+  "cycles": [
+    {
+      "id": "avatar",
+      "name": "Avatar",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Airship Engine Room",
+          "oracle_id": null
+        },
+        {
+          "name": "Boiling Rock Prison",
+          "oracle_id": null
+        },
+        {
+          "name": "Foggy Bottom Swamp",
+          "oracle_id": null
+        },
+        {
+          "name": "Kyoshi Village",
+          "oracle_id": null
+        },
+        {
+          "name": "Meditation Pools",
+          "oracle_id": null
+        },
+        {
+          "name": "Misty Palms Oasis",
+          "oracle_id": null
+        },
+        {
+          "name": "North Pole Gates",
+          "oracle_id": null
+        },
+        {
+          "name": "Omashu City",
+          "oracle_id": null
+        },
+        {
+          "name": "Serpent's Pass",
+          "oracle_id": null
+        },
+        {
+          "name": "Sun-Blessed Peak",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "battle",
+      "name": "Battle",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 5,
+      "members": [
+        {
+          "name": "Canopy Vista",
+          "oracle_id": null
+        },
+        {
+          "name": "Cinder Glade",
+          "oracle_id": null
+        },
+        {
+          "name": "Prairie Stream",
+          "oracle_id": null
+        },
+        {
+          "name": "Smoldering Marsh",
+          "oracle_id": null
+        },
+        {
+          "name": "Sunken Hollow",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "bond",
+      "name": "Bond",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Bountiful Promenade",
+          "oracle_id": null
+        },
+        {
+          "name": "Luxury Suite",
+          "oracle_id": null
+        },
+        {
+          "name": "Morphic Pool",
+          "oracle_id": null
+        },
+        {
+          "name": "Rejuvenating Springs",
+          "oracle_id": null
+        },
+        {
+          "name": "Sea of Clouds",
+          "oracle_id": null
+        },
+        {
+          "name": "Spectator Seating",
+          "oracle_id": null
+        },
+        {
+          "name": "Spire Garden",
+          "oracle_id": null
+        },
+        {
+          "name": "Training Center",
+          "oracle_id": null
+        },
+        {
+          "name": "Undergrowth Stadium",
+          "oracle_id": null
+        },
+        {
+          "name": "Vault of Champions",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "bounce",
+      "name": "Bounce",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Azorius Chancery",
+          "oracle_id": null
+        },
+        {
+          "name": "Boros Garrison",
+          "oracle_id": null
+        },
+        {
+          "name": "Dimir Aqueduct",
+          "oracle_id": null
+        },
+        {
+          "name": "Golgari Rot Farm",
+          "oracle_id": null
+        },
+        {
+          "name": "Gruul Turf",
+          "oracle_id": null
+        },
+        {
+          "name": "Izzet Boilerworks",
+          "oracle_id": null
+        },
+        {
+          "name": "Orzhov Basilica",
+          "oracle_id": null
+        },
+        {
+          "name": "Rakdos Carnarium",
+          "oracle_id": null
+        },
+        {
+          "name": "Selesnya Sanctuary",
+          "oracle_id": null
+        },
+        {
+          "name": "Simic Growth Chamber",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "cycling-dual",
+      "name": "Cycling Dual",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 5,
+      "members": [
+        {
+          "name": "Canyon Slough",
+          "oracle_id": null
+        },
+        {
+          "name": "Fetid Pools",
+          "oracle_id": null
+        },
+        {
+          "name": "Irrigated Farmland",
+          "oracle_id": null
+        },
+        {
+          "name": "Scattered Groves",
+          "oracle_id": null
+        },
+        {
+          "name": "Sheltered Thicket",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "fast",
+      "name": "Fast",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Blackcleave Cliffs",
+          "oracle_id": null
+        },
+        {
+          "name": "Blooming Marsh",
+          "oracle_id": null
+        },
+        {
+          "name": "Botanical Sanctum",
+          "oracle_id": null
+        },
+        {
+          "name": "Concealed Courtyard",
+          "oracle_id": null
+        },
+        {
+          "name": "Copperline Gorge",
+          "oracle_id": null
+        },
+        {
+          "name": "Darkslick Shores",
+          "oracle_id": null
+        },
+        {
+          "name": "Inspiring Vantage",
+          "oracle_id": null
+        },
+        {
+          "name": "Razorverge Thicket",
+          "oracle_id": null
+        },
+        {
+          "name": "Seachrome Coast",
+          "oracle_id": null
+        },
+        {
+          "name": "Spirebluff Canal",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "fetch",
+      "name": "Fetch",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Arid Mesa",
+          "oracle_id": null
+        },
+        {
+          "name": "Bloodstained Mire",
+          "oracle_id": null
+        },
+        {
+          "name": "Flooded Strand",
+          "oracle_id": null
+        },
+        {
+          "name": "Marsh Flats",
+          "oracle_id": null
+        },
+        {
+          "name": "Misty Rainforest",
+          "oracle_id": null
+        },
+        {
+          "name": "Polluted Delta",
+          "oracle_id": null
+        },
+        {
+          "name": "Scalding Tarn",
+          "oracle_id": null
+        },
+        {
+          "name": "Verdant Catacombs",
+          "oracle_id": null
+        },
+        {
+          "name": "Windswept Heath",
+          "oracle_id": null
+        },
+        {
+          "name": "Wooded Foothills",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "filter",
+      "name": "Filter",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Cascade Bluffs",
+          "oracle_id": null
+        },
+        {
+          "name": "Fetid Heath",
+          "oracle_id": null
+        },
+        {
+          "name": "Fire-Lit Thicket",
+          "oracle_id": null
+        },
+        {
+          "name": "Flooded Grove",
+          "oracle_id": null
+        },
+        {
+          "name": "Graven Cairns",
+          "oracle_id": null
+        },
+        {
+          "name": "Mystic Gate",
+          "oracle_id": null
+        },
+        {
+          "name": "Rugged Prairie",
+          "oracle_id": null
+        },
+        {
+          "name": "Sunken Ruins",
+          "oracle_id": null
+        },
+        {
+          "name": "Twilight Mire",
+          "oracle_id": null
+        },
+        {
+          "name": "Wooded Bastion",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "final-fantasy-town",
+      "name": "Final Fantasy Town",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Baron, Airship Kingdom",
+          "oracle_id": null
+        },
+        {
+          "name": "Gohn, Town of Ruin",
+          "oracle_id": null
+        },
+        {
+          "name": "Gongaga, Reactor Town",
+          "oracle_id": null
+        },
+        {
+          "name": "Guadosalam, Farplane Gateway",
+          "oracle_id": null
+        },
+        {
+          "name": "Insomnia, Crown City",
+          "oracle_id": null
+        },
+        {
+          "name": "Rabanastre, Royal City",
+          "oracle_id": null
+        },
+        {
+          "name": "Sharlayan, Nation of Scholars",
+          "oracle_id": null
+        },
+        {
+          "name": "Treno, Dark City",
+          "oracle_id": null
+        },
+        {
+          "name": "Vector, Imperial Capital",
+          "oracle_id": null
+        },
+        {
+          "name": "Windurst, Federation Center",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "gain",
+      "name": "Gain",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 11,
+      "members": [
+        {
+          "name": "Bloodfell Caves",
+          "oracle_id": null
+        },
+        {
+          "name": "Blossoming Sands",
+          "oracle_id": null
+        },
+        {
+          "name": "Dismal Backwater",
+          "oracle_id": null
+        },
+        {
+          "name": "Jungle Hollow",
+          "oracle_id": null
+        },
+        {
+          "name": "Jwar Isle Refuge",
+          "oracle_id": null
+        },
+        {
+          "name": "Rugged Highlands",
+          "oracle_id": null
+        },
+        {
+          "name": "Scoured Barrens",
+          "oracle_id": null
+        },
+        {
+          "name": "Swiftwater Cliffs",
+          "oracle_id": null
+        },
+        {
+          "name": "Thornwood Falls",
+          "oracle_id": null
+        },
+        {
+          "name": "Tranquil Cove",
+          "oracle_id": null
+        },
+        {
+          "name": "Wind-Scarred Crag",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "guildgate",
+      "name": "Guildgate",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Azorius Guildgate",
+          "oracle_id": null
+        },
+        {
+          "name": "Boros Guildgate",
+          "oracle_id": null
+        },
+        {
+          "name": "Dimir Guildgate",
+          "oracle_id": null
+        },
+        {
+          "name": "Golgari Guildgate",
+          "oracle_id": null
+        },
+        {
+          "name": "Gruul Guildgate",
+          "oracle_id": null
+        },
+        {
+          "name": "Izzet Guildgate",
+          "oracle_id": null
+        },
+        {
+          "name": "Orzhov Guildgate",
+          "oracle_id": null
+        },
+        {
+          "name": "Rakdos Guildgate",
+          "oracle_id": null
+        },
+        {
+          "name": "Selesnya Guildgate",
+          "oracle_id": null
+        },
+        {
+          "name": "Simic Guildgate",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "horizon",
+      "name": "Horizon",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 6,
+      "members": [
+        {
+          "name": "Fiery Islet",
+          "oracle_id": null
+        },
+        {
+          "name": "Horizon Canopy",
+          "oracle_id": null
+        },
+        {
+          "name": "Nurturing Peatland",
+          "oracle_id": null
+        },
+        {
+          "name": "Silent Clearing",
+          "oracle_id": null
+        },
+        {
+          "name": "Sunbaked Canyon",
+          "oracle_id": null
+        },
+        {
+          "name": "Waterlogged Grove",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "lair",
+      "name": "Lair",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 5,
+      "members": [
+        {
+          "name": "Crosis's Catacombs",
+          "oracle_id": null
+        },
+        {
+          "name": "Darigaaz's Caldera",
+          "oracle_id": null
+        },
+        {
+          "name": "Dromar's Cavern",
+          "oracle_id": null
+        },
+        {
+          "name": "Rith's Grove",
+          "oracle_id": null
+        },
+        {
+          "name": "Treva's Ruins",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "marvel-conditional",
+      "name": "Marvel Conditional",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 5,
+      "members": [
+        {
+          "name": "Dark Fortress",
+          "oracle_id": null
+        },
+        {
+          "name": "Gathering Place",
+          "oracle_id": null
+        },
+        {
+          "name": "Gleaming Bastion",
+          "oracle_id": null
+        },
+        {
+          "name": "Hidden Lair",
+          "oracle_id": null
+        },
+        {
+          "name": "Training Compound",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "marvel-super-heroes",
+      "name": "Marvel Super Heroes",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "A.I.M. Labs",
+          "oracle_id": null
+        },
+        {
+          "name": "Asgardian Citadel",
+          "oracle_id": null
+        },
+        {
+          "name": "Avengers Hangar",
+          "oracle_id": null
+        },
+        {
+          "name": "Birnin Zana Plaza",
+          "oracle_id": null
+        },
+        {
+          "name": "Fisk Tower",
+          "oracle_id": null
+        },
+        {
+          "name": "Hell's Kitchen",
+          "oracle_id": null
+        },
+        {
+          "name": "Los Diablos Missile Base",
+          "oracle_id": null
+        },
+        {
+          "name": "Pym Technologies",
+          "oracle_id": null
+        },
+        {
+          "name": "Stark Industries",
+          "oracle_id": null
+        },
+        {
+          "name": "Subterranean Cavern",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "odyssey-filter",
+      "name": "Odyssey Filter",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 5,
+      "members": [
+        {
+          "name": "Darkwater Catacombs",
+          "oracle_id": null
+        },
+        {
+          "name": "Mossfire Valley",
+          "oracle_id": null
+        },
+        {
+          "name": "Shadowblood Ridge",
+          "oracle_id": null
+        },
+        {
+          "name": "Skycloud Expanse",
+          "oracle_id": null
+        },
+        {
+          "name": "Sungrass Prairie",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "pain",
+      "name": "Pain",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Adarkar Wastes",
+          "oracle_id": null
+        },
+        {
+          "name": "Battlefield Forge",
+          "oracle_id": null
+        },
+        {
+          "name": "Brushland",
+          "oracle_id": null
+        },
+        {
+          "name": "Caves of Koilos",
+          "oracle_id": null
+        },
+        {
+          "name": "Karplusan Forest",
+          "oracle_id": null
+        },
+        {
+          "name": "Llanowar Wastes",
+          "oracle_id": null
+        },
+        {
+          "name": "Shivan Reef",
+          "oracle_id": null
+        },
+        {
+          "name": "Sulfurous Springs",
+          "oracle_id": null
+        },
+        {
+          "name": "Underground River",
+          "oracle_id": null
+        },
+        {
+          "name": "Yavimaya Coast",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "panorama",
+      "name": "Panorama",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 5,
+      "members": [
+        {
+          "name": "Bant Panorama",
+          "oracle_id": null
+        },
+        {
+          "name": "Esper Panorama",
+          "oracle_id": null
+        },
+        {
+          "name": "Grixis Panorama",
+          "oracle_id": null
+        },
+        {
+          "name": "Jund Panorama",
+          "oracle_id": null
+        },
+        {
+          "name": "Naya Panorama",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "pathway",
+      "name": "Pathway",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Barkchannel Pathway",
+          "oracle_id": null
+        },
+        {
+          "name": "Blightstep Pathway",
+          "oracle_id": null
+        },
+        {
+          "name": "Branchloft Pathway",
+          "oracle_id": null
+        },
+        {
+          "name": "Brightclimb Pathway",
+          "oracle_id": null
+        },
+        {
+          "name": "Clearwater Pathway",
+          "oracle_id": null
+        },
+        {
+          "name": "Cragcrown Pathway",
+          "oracle_id": null
+        },
+        {
+          "name": "Darkbore Pathway",
+          "oracle_id": null
+        },
+        {
+          "name": "Hengegate Pathway",
+          "oracle_id": null
+        },
+        {
+          "name": "Needleverge Pathway",
+          "oracle_id": null
+        },
+        {
+          "name": "Riverglide Pathway",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "reveal",
+      "name": "Reveal",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Choked Estuary",
+          "oracle_id": null
+        },
+        {
+          "name": "Foreboding Ruins",
+          "oracle_id": null
+        },
+        {
+          "name": "Fortified Village",
+          "oracle_id": null
+        },
+        {
+          "name": "Frostboil Snarl",
+          "oracle_id": null
+        },
+        {
+          "name": "Furycalm Snarl",
+          "oracle_id": null
+        },
+        {
+          "name": "Game Trail",
+          "oracle_id": null
+        },
+        {
+          "name": "Necroblossom Snarl",
+          "oracle_id": null
+        },
+        {
+          "name": "Port Town",
+          "oracle_id": null
+        },
+        {
+          "name": "Shineshadow Snarl",
+          "oracle_id": null
+        },
+        {
+          "name": "Vineglimmer Snarl",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "scry-temples",
+      "name": "Scry Temples",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Temple of Abandon",
+          "oracle_id": null
+        },
+        {
+          "name": "Temple of Deceit",
+          "oracle_id": null
+        },
+        {
+          "name": "Temple of Enlightenment",
+          "oracle_id": null
+        },
+        {
+          "name": "Temple of Epiphany",
+          "oracle_id": null
+        },
+        {
+          "name": "Temple of Malady",
+          "oracle_id": null
+        },
+        {
+          "name": "Temple of Malice",
+          "oracle_id": null
+        },
+        {
+          "name": "Temple of Mystery",
+          "oracle_id": null
+        },
+        {
+          "name": "Temple of Plenty",
+          "oracle_id": null
+        },
+        {
+          "name": "Temple of Silence",
+          "oracle_id": null
+        },
+        {
+          "name": "Temple of Triumph",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "shock",
+      "name": "Shock",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Blood Crypt",
+          "oracle_id": null
+        },
+        {
+          "name": "Breeding Pool",
+          "oracle_id": null
+        },
+        {
+          "name": "Godless Shrine",
+          "oracle_id": null
+        },
+        {
+          "name": "Hallowed Fountain",
+          "oracle_id": null
+        },
+        {
+          "name": "Overgrown Tomb",
+          "oracle_id": null
+        },
+        {
+          "name": "Sacred Foundry",
+          "oracle_id": null
+        },
+        {
+          "name": "Steam Vents",
+          "oracle_id": null
+        },
+        {
+          "name": "Stomping Ground",
+          "oracle_id": null
+        },
+        {
+          "name": "Temple Garden",
+          "oracle_id": null
+        },
+        {
+          "name": "Watery Grave",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "slow",
+      "name": "Slow",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Deathcap Glade",
+          "oracle_id": null
+        },
+        {
+          "name": "Deserted Beach",
+          "oracle_id": null
+        },
+        {
+          "name": "Dreamroot Cascade",
+          "oracle_id": null
+        },
+        {
+          "name": "Haunted Ridge",
+          "oracle_id": null
+        },
+        {
+          "name": "Overgrown Farmland",
+          "oracle_id": null
+        },
+        {
+          "name": "Rockfall Vale",
+          "oracle_id": null
+        },
+        {
+          "name": "Shattered Sanctum",
+          "oracle_id": null
+        },
+        {
+          "name": "Shipwreck Marsh",
+          "oracle_id": null
+        },
+        {
+          "name": "Stormcarved Coast",
+          "oracle_id": null
+        },
+        {
+          "name": "Sundown Pass",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "snow",
+      "name": "Snow",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Alpine Meadow",
+          "oracle_id": null
+        },
+        {
+          "name": "Arctic Treeline",
+          "oracle_id": null
+        },
+        {
+          "name": "Glacial Floodplain",
+          "oracle_id": null
+        },
+        {
+          "name": "Highland Forest",
+          "oracle_id": null
+        },
+        {
+          "name": "Ice Tunnel",
+          "oracle_id": null
+        },
+        {
+          "name": "Rimewood Falls",
+          "oracle_id": null
+        },
+        {
+          "name": "Snowfield Sinkhole",
+          "oracle_id": null
+        },
+        {
+          "name": "Sulfurous Mire",
+          "oracle_id": null
+        },
+        {
+          "name": "Volatile Fjord",
+          "oracle_id": null
+        },
+        {
+          "name": "Woodland Chasm",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "spider-man",
+      "name": "Spider-Man",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 5,
+      "members": [
+        {
+          "name": "Ominous Asylum",
+          "oracle_id": null
+        },
+        {
+          "name": "Savage Mansion",
+          "oracle_id": null
+        },
+        {
+          "name": "Sinister Hideout",
+          "oracle_id": null
+        },
+        {
+          "name": "Suburban Sanctuary",
+          "oracle_id": null
+        },
+        {
+          "name": "University Campus",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "star-trek-gain",
+      "name": "Star Trek Gain",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Andoria",
+          "oracle_id": null
+        },
+        {
+          "name": "Bajor",
+          "oracle_id": null
+        },
+        {
+          "name": "Cardassia Prime",
+          "oracle_id": null
+        },
+        {
+          "name": "Earth, Sector 001",
+          "oracle_id": null
+        },
+        {
+          "name": "Ferenginar",
+          "oracle_id": null
+        },
+        {
+          "name": "Orion",
+          "oracle_id": null
+        },
+        {
+          "name": "Qo'noS",
+          "oracle_id": null
+        },
+        {
+          "name": "Risa",
+          "oracle_id": null
+        },
+        {
+          "name": "Romulus",
+          "oracle_id": null
+        },
+        {
+          "name": "Vulcan",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "storage",
+      "name": "Storage",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 5,
+      "members": [
+        {
+          "name": "Calciform Pools",
+          "oracle_id": null
+        },
+        {
+          "name": "Dreadship Reef",
+          "oracle_id": null
+        },
+        {
+          "name": "Fungal Reaches",
+          "oracle_id": null
+        },
+        {
+          "name": "Molten Slagheap",
+          "oracle_id": null
+        },
+        {
+          "name": "Saltcrusted Steppe",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "strixhaven-surveil",
+      "name": "Strixhaven Surveil",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 5,
+      "members": [
+        {
+          "name": "Fields of Strife",
+          "oracle_id": null
+        },
+        {
+          "name": "Forum of Amity",
+          "oracle_id": null
+        },
+        {
+          "name": "Paradox Gardens",
+          "oracle_id": null
+        },
+        {
+          "name": "Spectacle Summit",
+          "oracle_id": null
+        },
+        {
+          "name": "Titan's Grave",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "surveil",
+      "name": "Surveil",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Commercial District",
+          "oracle_id": null
+        },
+        {
+          "name": "Elegant Parlor",
+          "oracle_id": null
+        },
+        {
+          "name": "Hedge Maze",
+          "oracle_id": null
+        },
+        {
+          "name": "Lush Portico",
+          "oracle_id": null
+        },
+        {
+          "name": "Meticulous Archive",
+          "oracle_id": null
+        },
+        {
+          "name": "Raucous Theater",
+          "oracle_id": null
+        },
+        {
+          "name": "Shadowy Backstreet",
+          "oracle_id": null
+        },
+        {
+          "name": "Thundering Falls",
+          "oracle_id": null
+        },
+        {
+          "name": "Undercity Sewers",
+          "oracle_id": null
+        },
+        {
+          "name": "Underground Mortuary",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "tainted",
+      "name": "Tainted",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 4,
+      "members": [
+        {
+          "name": "Tainted Field",
+          "oracle_id": null
+        },
+        {
+          "name": "Tainted Isle",
+          "oracle_id": null
+        },
+        {
+          "name": "Tainted Peak",
+          "oracle_id": null
+        },
+        {
+          "name": "Tainted Wood",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "tempest-pain",
+      "name": "Tempest Pain",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 5,
+      "members": [
+        {
+          "name": "Caldera Lake",
+          "oracle_id": null
+        },
+        {
+          "name": "Pine Barrens",
+          "oracle_id": null
+        },
+        {
+          "name": "Salt Flats",
+          "oracle_id": null
+        },
+        {
+          "name": "Scabland",
+          "oracle_id": null
+        },
+        {
+          "name": "Skyshroud Forest",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "tmnt-gain",
+      "name": "TMNT Gain",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 5,
+      "members": [
+        {
+          "name": "Dimension X",
+          "oracle_id": null
+        },
+        {
+          "name": "Foot Headquarters",
+          "oracle_id": null
+        },
+        {
+          "name": "Illegitimate Business",
+          "oracle_id": null
+        },
+        {
+          "name": "Mutant Town",
+          "oracle_id": null
+        },
+        {
+          "name": "TCRI Building",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "triome",
+      "name": "Triome",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Indatha Triome",
+          "oracle_id": null
+        },
+        {
+          "name": "Jetmir's Garden",
+          "oracle_id": null
+        },
+        {
+          "name": "Ketria Triome",
+          "oracle_id": null
+        },
+        {
+          "name": "Raffine's Tower",
+          "oracle_id": null
+        },
+        {
+          "name": "Raugrin Triome",
+          "oracle_id": null
+        },
+        {
+          "name": "Savai Triome",
+          "oracle_id": null
+        },
+        {
+          "name": "Spara's Headquarters",
+          "oracle_id": null
+        },
+        {
+          "name": "Xander's Lounge",
+          "oracle_id": null
+        },
+        {
+          "name": "Zagoth Triome",
+          "oracle_id": null
+        },
+        {
+          "name": "Ziatora's Proving Ground",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "typed-dual",
+      "name": "Typed Dual",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Contaminated Aquifer",
+          "oracle_id": null
+        },
+        {
+          "name": "Geothermal Bog",
+          "oracle_id": null
+        },
+        {
+          "name": "Haunted Mire",
+          "oracle_id": null
+        },
+        {
+          "name": "Idyllic Beachfront",
+          "oracle_id": null
+        },
+        {
+          "name": "Molten Tributary",
+          "oracle_id": null
+        },
+        {
+          "name": "Radiant Grove",
+          "oracle_id": null
+        },
+        {
+          "name": "Sacred Peaks",
+          "oracle_id": null
+        },
+        {
+          "name": "Sunlit Marsh",
+          "oracle_id": null
+        },
+        {
+          "name": "Tangled Islet",
+          "oracle_id": null
+        },
+        {
+          "name": "Wooded Ridgeline",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    },
+    {
+      "id": "verge",
+      "name": "Verge",
+      "status": "approved",
+      "description": "",
+      "color_scope": "unknown",
+      "expected_member_count": 10,
+      "members": [
+        {
+          "name": "Blazemire Verge",
+          "oracle_id": null
+        },
+        {
+          "name": "Bleachbone Verge",
+          "oracle_id": null
+        },
+        {
+          "name": "Floodfarm Verge",
+          "oracle_id": null
+        },
+        {
+          "name": "Gloomlake Verge",
+          "oracle_id": null
+        },
+        {
+          "name": "Hushwood Verge",
+          "oracle_id": null
+        },
+        {
+          "name": "Riverpyre Verge",
+          "oracle_id": null
+        },
+        {
+          "name": "Sunbillow Verge",
+          "oracle_id": null
+        },
+        {
+          "name": "Thornspire Verge",
+          "oracle_id": null
+        },
+        {
+          "name": "Wastewood Verge",
+          "oracle_id": null
+        },
+        {
+          "name": "Willowrush Verge",
+          "oracle_id": null
+        }
+      ],
+      "sources": [],
+      "reviewed_at": null,
+      "reviewed_by": null,
+      "notes": "Imported from user-provided MTG Lands.xlsx, Lands sheet; cycle name preserved as written. Oracle IDs pending Scryfall matching."
+    }
+  ],
   "candidates": []
 }
