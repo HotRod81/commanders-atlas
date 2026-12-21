@@ -13,15 +13,23 @@ on:
         default: default_cards
 
 permissions:
-  contents: read
+  contents: write
+
+concurrency:
+  group: atlas-land-baseline-main
+  cancel-in-progress: false
 
 jobs:
   import:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - name: Checkout repository
+      - name: Checkout main branch
         uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -33,6 +41,11 @@ jobs:
 
       - name: Run automated tests
         run: python -m unittest discover -s tests -v
+
+      - name: Confirm existing baseline
+        run: |
+          test -s cycle_detection_baseline.json
+          python -c "import json; b=json.load(open('cycle_detection_baseline.json')); assert b['language']=='en' and len(b['known_oracle_ids'])>0"
 
       - name: Import English land data
         run: python import_scryfall.py --bulk-type '${{ inputs.dataset }}' --output data
@@ -71,17 +84,49 @@ jobs:
             --output-baseline data/cycle_detection_baseline.next.json \
             --report data/new_cycle_candidates.json
 
-      - name: Show summaries
+      - name: Validate detection and decide whether baseline may advance
+        id: review
+        shell: bash
         run: |
-          python -c "import json; print('Import:', json.load(open('data/manifest.json'))['counts'])"
-          python -c "import json; print('Classification:', json.load(open('data/land_classification_report.json'))['counts'])"
-          python -c "import json; r=json.load(open('data/new_cycle_candidates.json')); print('Detection:', {'mode':r['mode'], 'new_land_count':r['new_land_count'], 'candidate_groups':len(r['candidates'])})"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          old = json.loads(Path('cycle_detection_baseline.json').read_text())
+          new = json.loads(Path('data/cycle_detection_baseline.next.json').read_text())
+          report = json.loads(Path('data/new_cycle_candidates.json').read_text())
+          before = set(old['known_oracle_ids'])
+          after = set(new['known_oracle_ids'])
+          if new['language'] != 'en' or not before.issubset(after):
+              raise SystemExit('Baseline validation failed: language mismatch or known IDs disappeared')
+          candidates = report.get('candidates', [])
+          allow = not candidates
+          print(f"Known IDs: {len(before)} -> {len(after)}; candidate groups: {len(candidates)}")
+          if not allow:
+              print('::warning::Candidate groups need review. Baseline will NOT advance, preventing lost notifications.')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f"advance={'true' if allow else 'false'}\n")
+          PY
+
+      - name: Persist updated baseline to main
+        if: steps.review.outputs.advance == 'true'
+        shell: bash
+        run: |
+          cp data/cycle_detection_baseline.next.json cycle_detection_baseline.json
+          git add cycle_detection_baseline.json
+          if git diff --cached --quiet; then
+            echo 'No baseline changes to commit.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update land cycle detection baseline [skip ci]'
+          git push origin HEAD:main
 
       - name: Upload reports and next baseline
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: atlas-stage-b-${{ inputs.dataset }}
+          name: atlas-baseline-${{ inputs.dataset }}
           path: |
             data/manifest.json
             data/land_cycle_match_report.json
