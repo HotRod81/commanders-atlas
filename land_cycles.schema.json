@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/commanders-atlas/land_cycles.schema.json",
+  "title": "Commander's Atlas Land Cycle Registry",
+  "description": "Versioned, curated registry of MTG land cycles and pending cycle candidates. Membership is keyed by Oracle ID when available, with card names used for human review.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "language", "cycles", "candidates"],
+  "properties": {
+    "schema_version": {"type": "string", "const": "1.0.0"},
+    "language": {"type": "string", "const": "en"},
+    "updated_at": {"type": ["string", "null"], "format": "date-time"},
+    "cycles": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/cycle"}
+    },
+    "candidates": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/candidate"}
+    }
+  },
+  "$defs": {
+    "member": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "oracle_id": {"type": ["string", "null"], "format": "uuid"},
+        "note": {"type": ["string", "null"]}
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["label", "url"],
+      "properties": {
+        "label": {"type": "string", "minLength": 1},
+        "url": {"type": "string", "format": "uri"},
+        "checked_at": {"type": ["string", "null"], "format": "date"}
+      }
+    },
+    "cycle": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "name", "status", "members"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "name": {"type": "string", "minLength": 1},
+        "aliases": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "status": {"const": "approved"},
+        "description": {"type": "string"},
+        "mechanics_tags": {"type": "array", "uniqueItems": true, "items": {"type": "string"}},
+        "color_scope": {"enum": ["colorless", "mono", "dual", "tri", "five", "mixed", "any", "unknown"]},
+        "expected_member_count": {"type": ["integer", "null"], "minimum": 0},
+        "members": {"type": "array", "items": {"$ref": "#/$defs/member"}},
+        "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}},
+        "reviewed_at": {"type": ["string", "null"], "format": "date"},
+        "reviewed_by": {"type": ["string", "null"]},
+        "notes": {"type": "string"}
+      }
+    },
+    "candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "status", "detected_at", "members", "reason"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "status": {"enum": ["pending_review", "needs_investigation", "rejected"]},
+        "suggested_name": {"type": ["string", "null"]},
+        "detected_at": {"type": "string", "format": "date-time"},
+        "reason": {"type": "string", "minLength": 1},
+        "members": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/member"}},
+        "evidence": {"type": "array", "items": {"type": "string"}},
+        "sources": {"type": "array", "items": {"$ref": "#/$defs/source"}},
+        "github_issue_number": {"type": ["integer", "null"], "minimum": 1},
+        "github_issue_url": {"type": ["string", "null"], "format": "uri"},
+        "notification_state": {"enum": ["not_requested", "issue_created", "closed"]},
+        "notes": {"type": "string"}
+      }
+    }
+  }
+}
